@@ -1,0 +1,2243 @@
+{
+  "version": 2,
+  "createdAt": "2026-12-02T16:38:36.851Z",
+  "wallet": "CSSJFgoeqidqVtHKSNP7i7s6WX8APHfH2kYGdLV195Jb",
+  "entities": [
+    "CSSJFgoeqidqVtHKSNP7i7s6WX8APHfH2kYGdLV195Jb",
+    "POPCAT",
+    "Bonk",
+    "SOL",
+    "USDT",
+    "AI",
+    "LADYBUG"
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "label": "Wallet total value",
+      "unit": "usd",
+      "value": 3343063.83380407,
+      "display": "$3.34M",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r1",
+        "pointer": "/data/attributes/total_value_usd"
+      }
+    },
+    {
+      "id": "f2",
+      "label": "Number of holdings",
+      "unit": "count",
+      "value": 6,
+      "display": "6",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r1",
+        "pointer": "/data/attributes/total_holdings"
+      }
+    },
+    {
+      "id": "f3",
+      "label": "POPCAT value",
+      "unit": "usd",
+      "value": 1841993.37042042,
+      "display": "$1.84M",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r1",
+        "pointer": "/data/attributes/balances/0/value_usd"
+      }
+    },
+    {
+      "id": "f4",
+      "label": "POPCAT share of wallet",
+      "unit": "pct",
+      "value": 55.09895897872872,
+      "display": "55.1%",
+      "derivation": {
+        "kind": "calc",
+        "fn": "share",
+        "inputs": [
+          "f3",
+          "f1"
+        ]
+      }
+    },
+    {
+      "id": "f5",
+      "label": "Bonk value",
+      "unit": "usd",
+      "value": 1500946.43440002,
+      "display": "$1.50M",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r1",
+        "pointer": "/data/attributes/balances/1/value_usd"
+      }
+    },
+    {
+      "id": "f6",
+      "label": "Bonk share of wallet",
+      "unit": "pct",
+      "value": 44.89733098192426,
+      "display": "44.9%",
+      "derivation": {
+        "kind": "calc",
+        "fn": "share",
+        "inputs": [
+          "f5",
+          "f1"
+        ]
+      }
+    },
+    {
+      "id": "f7",
+      "label": "SOL value",
+      "unit": "usd",
+      "value": 70.8539364568473,
+      "display": "$70.85",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r1",
+        "pointer": "/data/attributes/balances/2/value_usd"
+      }
+    },
+    {
+      "id": "f8",
+      "label": "SOL share of wallet",
+      "unit": "pct",
+      "value": 0.002119431155947227,
+      "display": "0.0%",
+      "derivation": {
+        "kind": "calc",
+        "fn": "share",
+        "inputs": [
+          "f7",
+          "f1"
+        ]
+      }
+    },
+    {
+      "id": "f9",
+      "label": "USDT value",
+      "unit": "usd",
+      "value": 49.916992675,
+      "display": "$49.92",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r1",
+        "pointer": "/data/attributes/balances/3/value_usd"
+      }
+    },
+    {
+      "id": "f10",
+      "label": "USDT share of wallet",
+      "unit": "pct",
+      "value": 0.0014931510481569087,
+      "display": "0.0%",
+      "derivation": {
+        "kind": "calc",
+        "fn": "share",
+        "inputs": [
+          "f9",
+          "f1"
+        ]
+      }
+    },
+    {
+      "id": "f11",
+      "label": "AI value",
+      "unit": "usd",
+      "value": 2.24373391645852,
+      "display": "$2.24",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r1",
+        "pointer": "/data/attributes/balances/4/value_usd"
+      }
+    },
+    {
+      "id": "f12",
+      "label": "AI share of wallet",
+      "unit": "pct",
+      "value": 0.00006711609553399933,
+      "display": "0.0%",
+      "derivation": {
+        "kind": "calc",
+        "fn": "share",
+        "inputs": [
+          "f11",
+          "f1"
+        ]
+      }
+    },
+    {
+      "id": "f13",
+      "label": "LADYBUG value",
+      "unit": "usd",
+      "value": 1.01432057408,
+      "display": "$1.01",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r1",
+        "pointer": "/data/attributes/balances/5/value_usd"
+      }
+    },
+    {
+      "id": "f14",
+      "label": "LADYBUG share of wallet",
+      "unit": "pct",
+      "value": 0.000030341047150326337,
+      "display": "0.0%",
+      "derivation": {
+        "kind": "calc",
+        "fn": "share",
+        "inputs": [
+          "f13",
+          "f1"
+        ]
+      }
+    },
+    {
+      "id": "f15",
+      "label": "USD stablecoins value",
+      "unit": "usd",
+      "value": 49.916992675,
+      "display": "$49.92",
+      "derivation": {
+        "kind": "calc",
+        "fn": "sum",
+        "inputs": [
+          "f9"
+        ]
+      }
+    },
+    {
+      "id": "f16",
+      "label": "USD stablecoins share of wallet",
+      "unit": "pct",
+      "value": 0.0014931510481569087,
+      "display": "0.0%",
+      "derivation": {
+        "kind": "calc",
+        "fn": "share",
+        "inputs": [
+          "f15",
+          "f1"
+        ]
+      }
+    },
+    {
+      "id": "f17",
+      "label": "SOL and liquid staking tokens value",
+      "unit": "usd",
+      "value": 70.8539364568473,
+      "display": "$70.85",
+      "derivation": {
+        "kind": "calc",
+        "fn": "sum",
+        "inputs": [
+          "f7"
+        ]
+      }
+    },
+    {
+      "id": "f18",
+      "label": "SOL and liquid staking tokens share of wallet",
+      "unit": "pct",
+      "value": 0.002119431155947227,
+      "display": "0.0%",
+      "derivation": {
+        "kind": "calc",
+        "fn": "share",
+        "inputs": [
+          "f17",
+          "f1"
+        ]
+      }
+    },
+    {
+      "id": "f19",
+      "label": "Max loss allowed when selling",
+      "unit": "pct2",
+      "value": 2,
+      "display": "2.00%",
+      "derivation": {
+        "kind": "policy",
+        "key": "exitSlippagePct",
+        "scale": 1
+      }
+    },
+    {
+      "id": "f20",
+      "label": "USDC price",
+      "unit": "usd",
+      "value": 1.0000723432,
+      "display": "$1.00",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r4",
+        "pointer": "/data/attributes/price_usd"
+      }
+    },
+    {
+      "id": "f21",
+      "label": "USDC decimals",
+      "unit": "count",
+      "value": 6,
+      "display": "6",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r4",
+        "pointer": "/data/attributes/decimals"
+      }
+    },
+    {
+      "id": "f22",
+      "label": "POPCAT balance (raw)",
+      "unit": "raw",
+      "value": 65000041665121064,
+      "display": "65000041665121064",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r1",
+        "pointer": "/data/attributes/balances/0/balance_raw"
+      }
+    },
+    {
+      "id": "f23",
+      "label": "POPCAT decimals",
+      "unit": "count",
+      "value": 9,
+      "display": "9",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r1",
+        "pointer": "/data/attributes/balances/0/decimals"
+      }
+    },
+    {
+      "id": "f24",
+      "label": "POPCAT Coingecko price",
+      "unit": "usd",
+      "value": 0.02833834138,
+      "display": "$0.03",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r1",
+        "pointer": "/data/attributes/balances/0/price_usd"
+      }
+    },
+    {
+      "id": "f25",
+      "label": "POPCAT exit amount in (raw)",
+      "unit": "raw",
+      "value": 634766031885947,
+      "display": "634766031885947",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r10",
+        "pointer": "/inAmount"
+      }
+    },
+    {
+      "id": "f26",
+      "label": "POPCAT exit USDC out (raw)",
+      "unit": "raw",
+      "value": 17642964318,
+      "display": "17642964318",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r10",
+        "pointer": "/outAmount"
+      }
+    },
+    {
+      "id": "f27",
+      "label": "POPCAT exit amount in USD",
+      "unit": "usd",
+      "value": 17988.21650801193,
+      "display": "$18.0K",
+      "derivation": {
+        "kind": "calc",
+        "fn": "rawToUsd",
+        "inputs": [
+          "f25",
+          "f23",
+          "f24"
+        ]
+      }
+    },
+    {
+      "id": "f28",
+      "label": "POPCAT exit loss vs Coingecko price",
+      "unit": "pct2",
+      "value": 1.912228715739961,
+      "display": "1.92%",
+      "derivation": {
+        "kind": "calc",
+        "fn": "impactPct",
+        "inputs": [
+          "f25",
+          "f23",
+          "f24",
+          "f26",
+          "f21",
+          "f20"
+        ]
+      }
+    },
+    {
+      "id": "f29",
+      "label": "POPCAT next tested amount in (raw)",
+      "unit": "raw",
+      "value": 729980936668839,
+      "display": "729980936668839",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r12",
+        "pointer": "/inAmount"
+      }
+    },
+    {
+      "id": "f30",
+      "label": "POPCAT next tested USDC out (raw)",
+      "unit": "raw",
+      "value": 20251243103,
+      "display": "20251243103",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r12",
+        "pointer": "/outAmount"
+      }
+    },
+    {
+      "id": "f31",
+      "label": "POPCAT next tested amount in USD",
+      "unit": "usd",
+      "value": 20686.44898421372,
+      "display": "$20.7K",
+      "derivation": {
+        "kind": "calc",
+        "fn": "rawToUsd",
+        "inputs": [
+          "f29",
+          "f23",
+          "f24"
+        ]
+      }
+    },
+    {
+      "id": "f32",
+      "label": "POPCAT next tested loss vs Coingecko price",
+      "unit": "pct2",
+      "value": 2.0967389899284594,
+      "display": "2.10%",
+      "derivation": {
+        "kind": "calc",
+        "fn": "impactPct",
+        "inputs": [
+          "f29",
+          "f23",
+          "f24",
+          "f30",
+          "f21",
+          "f20"
+        ]
+      }
+    },
+    {
+      "id": "f33",
+      "label": "POPCAT tested amount in (raw)",
+      "unit": "raw",
+      "value": 65000041665121064,
+      "display": "65000041665121064",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r5",
+        "pointer": "/inAmount"
+      }
+    },
+    {
+      "id": "f34",
+      "label": "POPCAT tested USDC out (raw)",
+      "unit": "raw",
+      "value": 792590000096,
+      "display": "792590000096",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r5",
+        "pointer": "/outAmount"
+      }
+    },
+    {
+      "id": "f35",
+      "label": "POPCAT tested amount in USD",
+      "unit": "usd",
+      "value": 1841993.3704204243,
+      "display": "$1.84M",
+      "derivation": {
+        "kind": "calc",
+        "fn": "rawToUsd",
+        "inputs": [
+          "f33",
+          "f23",
+          "f24"
+        ]
+      }
+    },
+    {
+      "id": "f36",
+      "label": "POPCAT tested loss vs Coingecko price",
+      "unit": "pct2",
+      "value": 56.96795920541354,
+      "display": "56.97%",
+      "derivation": {
+        "kind": "calc",
+        "fn": "impactPct",
+        "inputs": [
+          "f33",
+          "f23",
+          "f24",
+          "f34",
+          "f21",
+          "f20"
+        ]
+      }
+    },
+    {
+      "id": "f37",
+      "label": "POPCAT tested amount in (raw)",
+      "unit": "raw",
+      "value": 16250010416280266,
+      "display": "16250010416280266",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r6",
+        "pointer": "/inAmount"
+      }
+    },
+    {
+      "id": "f38",
+      "label": "POPCAT tested USDC out (raw)",
+      "unit": "raw",
+      "value": 344748498500,
+      "display": "344748498500",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r6",
+        "pointer": "/outAmount"
+      }
+    },
+    {
+      "id": "f39",
+      "label": "POPCAT tested amount in USD",
+      "unit": "usd",
+      "value": 460498.34260510607,
+      "display": "$460.5K",
+      "derivation": {
+        "kind": "calc",
+        "fn": "rawToUsd",
+        "inputs": [
+          "f37",
+          "f23",
+          "f24"
+        ]
+      }
+    },
+    {
+      "id": "f40",
+      "label": "POPCAT tested loss vs Coingecko price",
+      "unit": "pct2",
+      "value": 25.130362737215684,
+      "display": "25.14%",
+      "derivation": {
+        "kind": "calc",
+        "fn": "impactPct",
+        "inputs": [
+          "f37",
+          "f23",
+          "f24",
+          "f38",
+          "f21",
+          "f20"
+        ]
+      }
+    },
+    {
+      "id": "f41",
+      "label": "POPCAT tested amount in (raw)",
+      "unit": "raw",
+      "value": 4062502604070066,
+      "display": "4062502604070066",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r7",
+        "pointer": "/inAmount"
+      }
+    },
+    {
+      "id": "f42",
+      "label": "POPCAT tested USDC out (raw)",
+      "unit": "raw",
+      "value": 105734214144,
+      "display": "105734214144",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r7",
+        "pointer": "/outAmount"
+      }
+    },
+    {
+      "id": "f43",
+      "label": "POPCAT tested amount in USD",
+      "unit": "usd",
+      "value": 115124.5856512765,
+      "display": "$115.1K",
+      "derivation": {
+        "kind": "calc",
+        "fn": "rawToUsd",
+        "inputs": [
+          "f41",
+          "f23",
+          "f24"
+        ]
+      }
+    },
+    {
+      "id": "f44",
+      "label": "POPCAT tested loss vs Coingecko price",
+      "unit": "pct2",
+      "value": 8.150059609592875,
+      "display": "8.16%",
+      "derivation": {
+        "kind": "calc",
+        "fn": "impactPct",
+        "inputs": [
+          "f41",
+          "f23",
+          "f24",
+          "f42",
+          "f21",
+          "f20"
+        ]
+      }
+    },
+    {
+      "id": "f45",
+      "label": "POPCAT tested amount in (raw)",
+      "unit": "raw",
+      "value": 1015625651017516,
+      "display": "1015625651017516",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r8",
+        "pointer": "/inAmount"
+      }
+    },
+    {
+      "id": "f46",
+      "label": "POPCAT tested USDC out (raw)",
+      "unit": "raw",
+      "value": 28018514912,
+      "display": "28018514912",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r8",
+        "pointer": "/outAmount"
+      }
+    },
+    {
+      "id": "f47",
+      "label": "POPCAT tested amount in USD",
+      "unit": "usd",
+      "value": 28781.146412819115,
+      "display": "$28.8K",
+      "derivation": {
+        "kind": "calc",
+        "fn": "rawToUsd",
+        "inputs": [
+          "f45",
+          "f23",
+          "f24"
+        ]
+      }
+    },
+    {
+      "id": "f48",
+      "label": "POPCAT tested loss vs Coingecko price",
+      "unit": "pct2",
+      "value": 2.6427180518853843,
+      "display": "2.65%",
+      "derivation": {
+        "kind": "calc",
+        "fn": "impactPct",
+        "inputs": [
+          "f45",
+          "f23",
+          "f24",
+          "f46",
+          "f21",
+          "f20"
+        ]
+      }
+    },
+    {
+      "id": "f49",
+      "label": "POPCAT tested amount in (raw)",
+      "unit": "raw",
+      "value": 253906412754379,
+      "display": "253906412754379",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r9",
+        "pointer": "/inAmount"
+      }
+    },
+    {
+      "id": "f50",
+      "label": "POPCAT tested USDC out (raw)",
+      "unit": "raw",
+      "value": 7110895770,
+      "display": "7110895770",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r9",
+        "pointer": "/outAmount"
+      }
+    },
+    {
+      "id": "f51",
+      "label": "POPCAT tested amount in USD",
+      "unit": "usd",
+      "value": 7195.286603204779,
+      "display": "$7.2K",
+      "derivation": {
+        "kind": "calc",
+        "fn": "rawToUsd",
+        "inputs": [
+          "f49",
+          "f23",
+          "f24"
+        ]
+      }
+    },
+    {
+      "id": "f52",
+      "label": "POPCAT tested loss vs Coingecko price",
+      "unit": "pct2",
+      "value": 1.165713235280319,
+      "display": "1.17%",
+      "derivation": {
+        "kind": "calc",
+        "fn": "impactPct",
+        "inputs": [
+          "f49",
+          "f23",
+          "f24",
+          "f50",
+          "f21",
+          "f20"
+        ]
+      }
+    },
+    {
+      "id": "f53",
+      "label": "POPCAT tested amount in (raw)",
+      "unit": "raw",
+      "value": 825195841451731,
+      "display": "825195841451731",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r11",
+        "pointer": "/inAmount"
+      }
+    },
+    {
+      "id": "f54",
+      "label": "POPCAT tested USDC out (raw)",
+      "unit": "raw",
+      "value": 22850077768,
+      "display": "22850077768",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r11",
+        "pointer": "/outAmount"
+      }
+    },
+    {
+      "id": "f55",
+      "label": "POPCAT tested amount in USD",
+      "unit": "usd",
+      "value": 23384.681460415508,
+      "display": "$23.4K",
+      "derivation": {
+        "kind": "calc",
+        "fn": "rawToUsd",
+        "inputs": [
+          "f53",
+          "f23",
+          "f24"
+        ]
+      }
+    },
+    {
+      "id": "f56",
+      "label": "POPCAT tested loss vs Coingecko price",
+      "unit": "pct2",
+      "value": 2.27905881707936,
+      "display": "2.28%",
+      "derivation": {
+        "kind": "calc",
+        "fn": "impactPct",
+        "inputs": [
+          "f53",
+          "f23",
+          "f24",
+          "f54",
+          "f21",
+          "f20"
+        ]
+      }
+    },
+    {
+      "id": "f57",
+      "label": "POPCAT share of position sellable within limit",
+      "unit": "pct",
+      "value": 0.9765625000000009,
+      "display": "1.0%",
+      "derivation": {
+        "kind": "calc",
+        "fn": "share",
+        "inputs": [
+          "f27",
+          "f3"
+        ]
+      }
+    },
+    {
+      "id": "f58",
+      "label": "Bonk balance (raw)",
+      "unit": "raw",
+      "value": 70000000000001100,
+      "display": "70000000000001100",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r1",
+        "pointer": "/data/attributes/balances/1/balance_raw"
+      }
+    },
+    {
+      "id": "f59",
+      "label": "Bonk decimals",
+      "unit": "count",
+      "value": 5,
+      "display": "5",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r1",
+        "pointer": "/data/attributes/balances/1/decimals"
+      }
+    },
+    {
+      "id": "f60",
+      "label": "Bonk Coingecko price",
+      "unit": "usd",
+      "value": 0.000002144209192,
+      "display": "$0.00",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r1",
+        "pointer": "/data/attributes/balances/1/price_usd"
+      }
+    },
+    {
+      "id": "f61",
+      "label": "Bonk exit amount in (raw)",
+      "unit": "raw",
+      "value": 2734375000000042,
+      "display": "2734375000000042",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r17",
+        "pointer": "/inAmount"
+      }
+    },
+    {
+      "id": "f62",
+      "label": "Bonk exit USDC out (raw)",
+      "unit": "raw",
+      "value": 57711481726,
+      "display": "57711481726",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r17",
+        "pointer": "/outAmount"
+      }
+    },
+    {
+      "id": "f63",
+      "label": "Bonk exit amount in USD",
+      "unit": "usd",
+      "value": 58630.720093750904,
+      "display": "$58.6K",
+      "derivation": {
+        "kind": "calc",
+        "fn": "rawToUsd",
+        "inputs": [
+          "f61",
+          "f59",
+          "f60"
+        ]
+      }
+    },
+    {
+      "id": "f64",
+      "label": "Bonk exit loss vs Coingecko price",
+      "unit": "pct2",
+      "value": 1.5607233426826683,
+      "display": "1.57%",
+      "derivation": {
+        "kind": "calc",
+        "fn": "impactPct",
+        "inputs": [
+          "f61",
+          "f59",
+          "f60",
+          "f62",
+          "f21",
+          "f20"
+        ]
+      }
+    },
+    {
+      "id": "f65",
+      "label": "Bonk next tested amount in (raw)",
+      "unit": "raw",
+      "value": 3144531250000048,
+      "display": "3144531250000048",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r19",
+        "pointer": "/inAmount"
+      }
+    },
+    {
+      "id": "f66",
+      "label": "Bonk next tested USDC out (raw)",
+      "unit": "raw",
+      "value": 65938731848,
+      "display": "65938731848",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r19",
+        "pointer": "/outAmount"
+      }
+    },
+    {
+      "id": "f67",
+      "label": "Bonk next tested amount in USD",
+      "unit": "usd",
+      "value": 67425.32810781353,
+      "display": "$67.4K",
+      "derivation": {
+        "kind": "calc",
+        "fn": "rawToUsd",
+        "inputs": [
+          "f65",
+          "f59",
+          "f60"
+        ]
+      }
+    },
+    {
+      "id": "f68",
+      "label": "Bonk next tested loss vs Coingecko price",
+      "unit": "pct2",
+      "value": 2.197729076791821,
+      "display": "2.20%",
+      "derivation": {
+        "kind": "calc",
+        "fn": "impactPct",
+        "inputs": [
+          "f65",
+          "f59",
+          "f60",
+          "f66",
+          "f21",
+          "f20"
+        ]
+      }
+    },
+    {
+      "id": "f69",
+      "label": "Bonk tested amount in (raw)",
+      "unit": "raw",
+      "value": 70000000000001100,
+      "display": "70000000000001100",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r13",
+        "pointer": "/inAmount"
+      }
+    },
+    {
+      "id": "f70",
+      "label": "Bonk tested USDC out (raw)",
+      "unit": "raw",
+      "value": 129715465617,
+      "display": "129715465617",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r13",
+        "pointer": "/outAmount"
+      }
+    },
+    {
+      "id": "f71",
+      "label": "Bonk tested amount in USD",
+      "unit": "usd",
+      "value": 1500946.4344000237,
+      "display": "$1.50M",
+      "derivation": {
+        "kind": "calc",
+        "fn": "rawToUsd",
+        "inputs": [
+          "f69",
+          "f59",
+          "f60"
+        ]
+      }
+    },
+    {
+      "id": "f72",
+      "label": "Bonk tested loss vs Coingecko price",
+      "unit": "pct2",
+      "value": 91.35712996308709,
+      "display": "91.36%",
+      "derivation": {
+        "kind": "calc",
+        "fn": "impactPct",
+        "inputs": [
+          "f69",
+          "f59",
+          "f60",
+          "f70",
+          "f21",
+          "f20"
+        ]
+      }
+    },
+    {
+      "id": "f73",
+      "label": "Bonk tested amount in (raw)",
+      "unit": "raw",
+      "value": 17500000000000276,
+      "display": "17500000000000275",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r14",
+        "pointer": "/inAmount"
+      }
+    },
+    {
+      "id": "f74",
+      "label": "Bonk tested USDC out (raw)",
+      "unit": "raw",
+      "value": 121716262298,
+      "display": "121716262298",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r14",
+        "pointer": "/outAmount"
+      }
+    },
+    {
+      "id": "f75",
+      "label": "Bonk tested amount in USD",
+      "unit": "usd",
+      "value": 375236.6086000059,
+      "display": "$375.2K",
+      "derivation": {
+        "kind": "calc",
+        "fn": "rawToUsd",
+        "inputs": [
+          "f73",
+          "f59",
+          "f60"
+        ]
+      }
+    },
+    {
+      "id": "f76",
+      "label": "Bonk tested loss vs Coingecko price",
+      "unit": "pct2",
+      "value": 67.56044989958244,
+      "display": "67.57%",
+      "derivation": {
+        "kind": "calc",
+        "fn": "impactPct",
+        "inputs": [
+          "f73",
+          "f59",
+          "f60",
+          "f74",
+          "f21",
+          "f20"
+        ]
+      }
+    },
+    {
+      "id": "f77",
+      "label": "Bonk tested amount in (raw)",
+      "unit": "raw",
+      "value": 4375000000000068,
+      "display": "4375000000000068",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r15",
+        "pointer": "/inAmount"
+      }
+    },
+    {
+      "id": "f78",
+      "label": "Bonk tested USDC out (raw)",
+      "unit": "raw",
+      "value": 88900100983,
+      "display": "88900100983",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r15",
+        "pointer": "/outAmount"
+      }
+    },
+    {
+      "id": "f79",
+      "label": "Bonk tested amount in USD",
+      "unit": "usd",
+      "value": 93809.15215000146,
+      "display": "$93.8K",
+      "derivation": {
+        "kind": "calc",
+        "fn": "rawToUsd",
+        "inputs": [
+          "f77",
+          "f59",
+          "f60"
+        ]
+      }
+    },
+    {
+      "id": "f80",
+      "label": "Bonk tested loss vs Coingecko price",
+      "unit": "pct2",
+      "value": 5.226163691765073,
+      "display": "5.23%",
+      "derivation": {
+        "kind": "calc",
+        "fn": "impactPct",
+        "inputs": [
+          "f77",
+          "f59",
+          "f60",
+          "f78",
+          "f21",
+          "f20"
+        ]
+      }
+    },
+    {
+      "id": "f81",
+      "label": "Bonk tested amount in (raw)",
+      "unit": "raw",
+      "value": 1093750000000017,
+      "display": "1093750000000017",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r16",
+        "pointer": "/inAmount"
+      }
+    },
+    {
+      "id": "f82",
+      "label": "Bonk tested USDC out (raw)",
+      "unit": "raw",
+      "value": 23457617907,
+      "display": "23457617907",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r16",
+        "pointer": "/outAmount"
+      }
+    },
+    {
+      "id": "f83",
+      "label": "Bonk tested amount in USD",
+      "unit": "usd",
+      "value": 23452.288037500366,
+      "display": "$23.5K",
+      "derivation": {
+        "kind": "calc",
+        "fn": "rawToUsd",
+        "inputs": [
+          "f81",
+          "f59",
+          "f60"
+        ]
+      }
+    },
+    {
+      "id": "f84",
+      "label": "Bonk tested loss vs Coingecko price",
+      "unit": "pct2",
+      "value": -0.029962401247018988,
+      "display": "-0.02%",
+      "derivation": {
+        "kind": "calc",
+        "fn": "impactPct",
+        "inputs": [
+          "f81",
+          "f59",
+          "f60",
+          "f82",
+          "f21",
+          "f20"
+        ]
+      }
+    },
+    {
+      "id": "f85",
+      "label": "Bonk tested amount in (raw)",
+      "unit": "raw",
+      "value": 3554687500000055,
+      "display": "3554687500000055",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r18",
+        "pointer": "/inAmount"
+      }
+    },
+    {
+      "id": "f86",
+      "label": "Bonk tested USDC out (raw)",
+      "unit": "raw",
+      "value": 73972229845,
+      "display": "73972229845",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r18",
+        "pointer": "/outAmount"
+      }
+    },
+    {
+      "id": "f87",
+      "label": "Bonk tested amount in USD",
+      "unit": "usd",
+      "value": 76219.93612187618,
+      "display": "$76.2K",
+      "derivation": {
+        "kind": "calc",
+        "fn": "rawToUsd",
+        "inputs": [
+          "f85",
+          "f59",
+          "f60"
+        ]
+      }
+    },
+    {
+      "id": "f88",
+      "label": "Bonk tested loss vs Coingecko price",
+      "unit": "pct2",
+      "value": 2.941953251538443,
+      "display": "2.95%",
+      "derivation": {
+        "kind": "calc",
+        "fn": "impactPct",
+        "inputs": [
+          "f85",
+          "f59",
+          "f60",
+          "f86",
+          "f21",
+          "f20"
+        ]
+      }
+    },
+    {
+      "id": "f89",
+      "label": "Bonk share of position sellable within limit",
+      "unit": "pct",
+      "value": 3.9062500000000084,
+      "display": "3.9%",
+      "derivation": {
+        "kind": "calc",
+        "fn": "share",
+        "inputs": [
+          "f63",
+          "f5"
+        ]
+      }
+    },
+    {
+      "id": "f90",
+      "label": "Value of measured positions",
+      "unit": "usd",
+      "value": 3342939.80482044,
+      "display": "$3.34M",
+      "derivation": {
+        "kind": "calc",
+        "fn": "sum",
+        "inputs": [
+          "f3",
+          "f5"
+        ]
+      }
+    },
+    {
+      "id": "f91",
+      "label": "Sum of the largest single sale per measured position, each within the loss limit",
+      "unit": "usd",
+      "value": 76618.93660176283,
+      "display": "$76.6K",
+      "derivation": {
+        "kind": "calc",
+        "fn": "sum",
+        "inputs": [
+          "f27",
+          "f63"
+        ]
+      }
+    },
+    {
+      "id": "f92",
+      "label": "That sum as a share of the measured positions' value",
+      "unit": "pct",
+      "value": 2.2919627954796002,
+      "display": "2.3%",
+      "derivation": {
+        "kind": "calc",
+        "fn": "share",
+        "inputs": [
+          "f91",
+          "f90"
+        ]
+      }
+    },
+    {
+      "id": "f93",
+      "label": "POPCAT GeckoTerminal score",
+      "unit": "score",
+      "value": 89.1948051948052,
+      "display": "89",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r20",
+        "pointer": "/data/attributes/gt_score"
+      }
+    },
+    {
+      "id": "f94",
+      "label": "POPCAT top 10 holders' share",
+      "unit": "pct",
+      "value": 41.6614,
+      "display": "41.7%",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r20",
+        "pointer": "/data/attributes/holders/distribution_percentage/top_10"
+      }
+    },
+    {
+      "id": "f95",
+      "label": "POPCAT holder count",
+      "unit": "count",
+      "value": 137260,
+      "display": "137,260",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r20",
+        "pointer": "/data/attributes/holders/count"
+      }
+    },
+    {
+      "id": "f96",
+      "label": "Bonk GeckoTerminal score",
+      "unit": "score",
+      "value": 61.99613636363637,
+      "display": "62",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r21",
+        "pointer": "/data/attributes/gt_score"
+      }
+    },
+    {
+      "id": "f97",
+      "label": "Bonk top 10 holders' share",
+      "unit": "pct",
+      "value": 40.5676,
+      "display": "40.6%",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r21",
+        "pointer": "/data/attributes/holders/distribution_percentage/top_10"
+      }
+    },
+    {
+      "id": "f98",
+      "label": "Bonk holder count",
+      "unit": "count",
+      "value": 1021337,
+      "display": "1,021,337",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r21",
+        "pointer": "/data/attributes/holders/count"
+      }
+    },
+    {
+      "id": "f99",
+      "label": "Share of daily volume you would sell",
+      "unit": "pct",
+      "value": 10,
+      "display": "10.0%",
+      "derivation": {
+        "kind": "policy",
+        "key": "volumeParticipationPct",
+        "scale": 1
+      }
+    },
+    {
+      "id": "f100",
+      "label": "POPCAT one-day trading volume",
+      "unit": "usd",
+      "value": 129854.112513144,
+      "display": "$129.9K",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r22",
+        "pointer": "/data/0/attributes/volume_usd/h24"
+      }
+    },
+    {
+      "id": "f101",
+      "label": "POPCAT position as a share of one-day volume",
+      "unit": "pctCapped",
+      "value": 1418.5098452187806,
+      "display": "over 1,000%",
+      "derivation": {
+        "kind": "calc",
+        "fn": "share",
+        "inputs": [
+          "f3",
+          "f100"
+        ]
+      }
+    },
+    {
+      "id": "f102",
+      "label": "POPCAT days to sell the position at the chosen share of daily volume",
+      "unit": "days",
+      "value": 141.85098452187805,
+      "display": "141.9 days",
+      "derivation": {
+        "kind": "calc",
+        "fn": "daysToExit",
+        "inputs": [
+          "f3",
+          "f100",
+          "f99"
+        ]
+      }
+    },
+    {
+      "id": "f103",
+      "label": "Bonk one-day trading volume",
+      "unit": "usd",
+      "value": 8101338.12232027,
+      "display": "$8.10M",
+      "derivation": {
+        "kind": "field",
+        "receipt": "r22",
+        "pointer": "/data/1/attributes/volume_usd/h24"
+      }
+    },
+    {
+      "id": "f104",
+      "label": "Bonk position as a share of one-day volume",
+      "unit": "pctCapped",
+      "value": 18.527142204628046,
+      "display": "18.5%",
+      "derivation": {
+        "kind": "calc",
+        "fn": "share",
+        "inputs": [
+          "f5",
+          "f103"
+        ]
+      }
+    },
+    {
+      "id": "f105",
+      "label": "Bonk days to sell the position at the chosen share of daily volume",
+      "unit": "days",
+      "value": 1.8527142204628044,
+      "display": "1.9 days",
+      "derivation": {
+        "kind": "calc",
+        "fn": "daysToExit",
+        "inputs": [
+          "f5",
+          "f103",
+          "f99"
+        ]
+      }
+    },
+    {
+      "id": "f106",
+      "label": "Policy limit maxSingleAssetPct",
+      "unit": "pct",
+      "value": 35,
+      "display": "35.0%",
+      "derivation": {
+        "kind": "policy",
+        "key": "maxSingleAssetPct",
+        "scale": 1
+      }
+    },
+    {
+      "id": "f107",
+      "label": "Policy limit minStablePct",
+      "unit": "pct",
+      "value": 20,
+      "display": "20.0%",
+      "derivation": {
+        "kind": "policy",
+        "key": "minStablePct",
+        "scale": 1
+      }
+    },
+    {
+      "id": "f108",
+      "label": "Policy limit minExitRatio",
+      "unit": "pct",
+      "value": 50,
+      "display": "50.0%",
+      "derivation": {
+        "kind": "policy",
+        "key": "minExitRatio",
+        "scale": 100
+      }
+    },
+    {
+      "id": "f109",
+      "label": "POPCAT USD above the cap",
+      "unit": "usd",
+      "value": 671921.0285889956,
+      "display": "$671.9K",
+      "derivation": {
+        "kind": "calc",
+        "fn": "overweightUsd",
+        "inputs": [
+          "f3",
+          "f1",
+          "f106"
+        ]
+      }
+    },
+    {
+      "id": "f110",
+      "label": "POPCAT separate sales needed",
+      "unit": "count",
+      "value": 38,
+      "display": "38",
+      "derivation": {
+        "kind": "calc",
+        "fn": "ceilDiv",
+        "inputs": [
+          "f109",
+          "f27"
+        ]
+      }
+    },
+    {
+      "id": "f111",
+      "label": "Bonk USD above the cap",
+      "unit": "usd",
+      "value": 330874.0925685954,
+      "display": "$330.9K",
+      "derivation": {
+        "kind": "calc",
+        "fn": "overweightUsd",
+        "inputs": [
+          "f5",
+          "f1",
+          "f106"
+        ]
+      }
+    },
+    {
+      "id": "f112",
+      "label": "Bonk separate sales needed",
+      "unit": "count",
+      "value": 6,
+      "display": "6",
+      "derivation": {
+        "kind": "calc",
+        "fn": "ceilDiv",
+        "inputs": [
+          "f111",
+          "f63"
+        ]
+      }
+    },
+    {
+      "id": "f113",
+      "label": "USD stablecoins to add",
+      "unit": "usd",
+      "value": 668562.849768139,
+      "display": "$668.6K",
+      "derivation": {
+        "kind": "calc",
+        "fn": "shortfallUsd",
+        "inputs": [
+          "f15",
+          "f1",
+          "f107"
+        ]
+      }
+    }
+  ],
+  "totalFact": "f1",
+  "pricedHoldings": [
+    {
+      "symbol": "POPCAT",
+      "address": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+      "valueFact": "f3",
+      "shareFact": "f4",
+      "coinIdEvidence": {
+        "receipt": "r1",
+        "pointer": "/data/attributes/balances/0/coingecko_coin_id"
+      }
+    },
+    {
+      "symbol": "Bonk",
+      "address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "valueFact": "f5",
+      "shareFact": "f6",
+      "coinIdEvidence": {
+        "receipt": "r1",
+        "pointer": "/data/attributes/balances/1/coingecko_coin_id"
+      }
+    },
+    {
+      "symbol": "SOL",
+      "address": "11111111111111111111111111111111",
+      "valueFact": "f7",
+      "shareFact": "f8",
+      "coinIdEvidence": {
+        "receipt": "r1",
+        "pointer": "/data/attributes/balances/2/coingecko_coin_id"
+      }
+    },
+    {
+      "symbol": "USDT",
+      "address": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+      "valueFact": "f9",
+      "shareFact": "f10",
+      "coinIdEvidence": {
+        "receipt": "r1",
+        "pointer": "/data/attributes/balances/3/coingecko_coin_id"
+      }
+    },
+    {
+      "symbol": "AI",
+      "address": "94ag2bTrsfm58B3E5nWkHT4kniNGqPiThyB49U7mpump",
+      "valueFact": "f11",
+      "shareFact": "f12",
+      "coinIdEvidence": {
+        "receipt": "r1",
+        "pointer": "/data/attributes/balances/4/coingecko_coin_id"
+      }
+    },
+    {
+      "symbol": "LADYBUG",
+      "address": "7TgfC7finEVA1QcCbn1Jb2cz4RiDL4if4ATEGHZupump",
+      "valueFact": "f13",
+      "shareFact": "f14",
+      "coinIdEvidence": {
+        "receipt": "r1",
+        "pointer": "/data/attributes/balances/5/coingecko_coin_id"
+      }
+    }
+  ],
+  "exposure": {
+    "buckets": [
+      {
+        "key": "usd-stables",
+        "label": "USD stablecoins",
+        "categories": [
+          "usd-stablecoin"
+        ],
+        "extraCoinIds": [],
+        "categoryReceipts": [
+          "r2"
+        ],
+        "valueFact": "f15",
+        "shareFact": "f16",
+        "members": [
+          {
+            "symbol": "USDT",
+            "valueFact": "f9",
+            "coinIdEvidence": {
+              "receipt": "r1",
+              "pointer": "/data/attributes/balances/3/coingecko_coin_id",
+              "equals": "tether"
+            },
+            "categoryEvidence": {
+              "receipt": "r2",
+              "pointer": "/0/id",
+              "equals": "tether"
+            }
+          }
+        ]
+      },
+      {
+        "key": "sol-and-lst",
+        "label": "SOL and liquid staking tokens",
+        "categories": [
+          "liquid-staking-tokens"
+        ],
+        "extraCoinIds": [
+          "solana"
+        ],
+        "categoryReceipts": [
+          "r3"
+        ],
+        "valueFact": "f17",
+        "shareFact": "f18",
+        "members": [
+          {
+            "symbol": "SOL",
+            "valueFact": "f7",
+            "coinIdEvidence": {
+              "receipt": "r1",
+              "pointer": "/data/attributes/balances/2/coingecko_coin_id",
+              "equals": "solana"
+            },
+            "categoryEvidence": {
+              "rule": "extraCoinIds",
+              "equals": "solana"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "policy": {
+    "maxSingleAssetPct": 35,
+    "maxBucketPct": {
+      "sol-and-lst": 60
+    },
+    "minStablePct": 20,
+    "exitSlippagePct": 2,
+    "minExitRatio": 0.5,
+    "minPositionUsdToCheck": 500,
+    "maxPositionsToMeasure": 6,
+    "volumeParticipationPct": 10,
+    "redFlags": {
+      "mintAuthority": true,
+      "freezeAuthority": true,
+      "honeypot": true,
+      "top10PctAbove": 60
+    }
+  },
+  "exits": [
+    {
+      "symbol": "POPCAT",
+      "address": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+      "status": "partial",
+      "nonMonotonic": false,
+      "quotesUsed": 8,
+      "error": null,
+      "errorReceipt": null,
+      "valueFact": "f3",
+      "balanceFact": "f22",
+      "limitFact": "f19",
+      "best": {
+        "inFact": "f25",
+        "outFact": "f26",
+        "usdFact": "f27",
+        "impactFact": "f28"
+      },
+      "firstFail": {
+        "inFact": "f29",
+        "outFact": "f30",
+        "usdFact": "f31",
+        "impactFact": "f32"
+      },
+      "ratioFact": "f57",
+      "curve": [
+        {
+          "usdFact": "f35",
+          "impactFact": "f36"
+        },
+        {
+          "usdFact": "f39",
+          "impactFact": "f40"
+        },
+        {
+          "usdFact": "f43",
+          "impactFact": "f44"
+        },
+        {
+          "usdFact": "f47",
+          "impactFact": "f48"
+        },
+        {
+          "usdFact": "f51",
+          "impactFact": "f52"
+        },
+        {
+          "usdFact": "f27",
+          "impactFact": "f28"
+        },
+        {
+          "usdFact": "f55",
+          "impactFact": "f56"
+        },
+        {
+          "usdFact": "f31",
+          "impactFact": "f32"
+        }
+      ],
+      "volume": {
+        "volumeFact": "f100",
+        "shareFact": "f101",
+        "participationFact": "f99",
+        "daysFact": "f102"
+      }
+    },
+    {
+      "symbol": "Bonk",
+      "address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "status": "partial",
+      "nonMonotonic": false,
+      "quotesUsed": 7,
+      "error": null,
+      "errorReceipt": null,
+      "valueFact": "f5",
+      "balanceFact": "f58",
+      "limitFact": "f19",
+      "best": {
+        "inFact": "f61",
+        "outFact": "f62",
+        "usdFact": "f63",
+        "impactFact": "f64"
+      },
+      "firstFail": {
+        "inFact": "f65",
+        "outFact": "f66",
+        "usdFact": "f67",
+        "impactFact": "f68"
+      },
+      "ratioFact": "f89",
+      "curve": [
+        {
+          "usdFact": "f71",
+          "impactFact": "f72"
+        },
+        {
+          "usdFact": "f75",
+          "impactFact": "f76"
+        },
+        {
+          "usdFact": "f79",
+          "impactFact": "f80"
+        },
+        {
+          "usdFact": "f83",
+          "impactFact": "f84"
+        },
+        {
+          "usdFact": "f63",
+          "impactFact": "f64"
+        },
+        {
+          "usdFact": "f87",
+          "impactFact": "f88"
+        },
+        {
+          "usdFact": "f67",
+          "impactFact": "f68"
+        }
+      ],
+      "volume": {
+        "volumeFact": "f103",
+        "shareFact": "f104",
+        "participationFact": "f99",
+        "daysFact": "f105"
+      }
+    }
+  ],
+  "safety": [
+    {
+      "symbol": "POPCAT",
+      "address": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+      "receipt": "r20",
+      "gtFact": "f93",
+      "top10Fact": "f94",
+      "countFact": "f95",
+      "mintAuthority": {
+        "receipt": "r20",
+        "pointer": "/data/attributes/mint_authority",
+        "value": "no"
+      },
+      "freezeAuthority": {
+        "receipt": "r20",
+        "pointer": "/data/attributes/freeze_authority",
+        "value": "no"
+      },
+      "honeypot": {
+        "receipt": "r20",
+        "pointer": "/data/attributes/is_honeypot",
+        "value": "unknown"
+      }
+    },
+    {
+      "symbol": "Bonk",
+      "address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "receipt": "r21",
+      "gtFact": "f96",
+      "top10Fact": "f97",
+      "countFact": "f98",
+      "mintAuthority": {
+        "receipt": "r21",
+        "pointer": "/data/attributes/mint_authority",
+        "value": "no"
+      },
+      "freezeAuthority": {
+        "receipt": "r21",
+        "pointer": "/data/attributes/freeze_authority",
+        "value": "no"
+      },
+      "honeypot": {
+        "receipt": "r21",
+        "pointer": "/data/attributes/is_honeypot",
+        "value": "unknown"
+      }
+    }
+  ],
+  "breaches": [
+    {
+      "id": "b1",
+      "type": "OVERWEIGHT_ASSET",
+      "subject": "POPCAT",
+      "address": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+      "valueFact": "f4",
+      "op": ">",
+      "limitKey": "maxSingleAssetPct",
+      "scale": 1,
+      "limitFact": "f106"
+    },
+    {
+      "id": "b2",
+      "type": "OVERWEIGHT_ASSET",
+      "subject": "Bonk",
+      "address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "valueFact": "f6",
+      "op": ">",
+      "limitKey": "maxSingleAssetPct",
+      "scale": 1,
+      "limitFact": "f106"
+    },
+    {
+      "id": "b3",
+      "type": "LOW_STABLES",
+      "subject": "usd-stables",
+      "valueFact": "f16",
+      "op": "<",
+      "limitKey": "minStablePct",
+      "scale": 1,
+      "limitFact": "f107"
+    },
+    {
+      "id": "b4",
+      "type": "ILLIQUID_POSITION",
+      "subject": "POPCAT",
+      "address": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+      "valueFact": "f57",
+      "op": "<",
+      "limitKey": "minExitRatio",
+      "scale": 100,
+      "limitFact": "f108"
+    },
+    {
+      "id": "b5",
+      "type": "ILLIQUID_POSITION",
+      "subject": "Bonk",
+      "address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "valueFact": "f89",
+      "op": "<",
+      "limitKey": "minExitRatio",
+      "scale": 100,
+      "limitFact": "f108"
+    }
+  ],
+  "proposal": {
+    "reduce": [
+      {
+        "symbol": "POPCAT",
+        "breachId": "b1",
+        "overFact": "f109",
+        "perSaleFact": "f27",
+        "tranchesFact": "f110"
+      },
+      {
+        "symbol": "Bonk",
+        "breachId": "b2",
+        "overFact": "f111",
+        "perSaleFact": "f63",
+        "tranchesFact": "f112"
+      }
+    ],
+    "raiseStables": {
+      "breachId": "b3",
+      "shortfallFact": "f113"
+    }
+  },
+  "narrative": "Wallet CSSJFgoeqidqVtHKSNP7i7s6WX8APHfH2kYGdLV195Jb holds {{f1}} across {{f2}} positions (Solana).\nPriced positions:\n- POPCAT: {{f3}} ({{f4}} of wallet)\n- Bonk: {{f5}} ({{f6}} of wallet)\n- SOL: {{f7}} ({{f8}} of wallet)\n- USDT: {{f9}} ({{f10}} of wallet)\n- AI: {{f11}} ({{f12}} of wallet)\n- LADYBUG: {{f13}} ({{f14}} of wallet)\nExposure by group (membership from Coingecko categories):\n- USD stablecoins: {{f15}} ({{f16}} of wallet) - USDT\n- SOL and liquid staking tokens: {{f17}} ({{f18}} of wallet) - SOL\nExit liquidity (sell into USDC via live Jupiter quotes, loss measured against the Coingecko price):\n- POPCAT: {{f27}} of {{f3}} ({{f57}}) sells within the {{f19}} limit, losing {{f28}}; the next tested amount, {{f31}}, would lose {{f32}}.\n- Bonk: {{f63}} of {{f5}} ({{f89}}) sells within the {{f19}} limit, losing {{f64}}; the next tested amount, {{f67}}, would lose {{f68}}.\nTrading depth (Coingecko one-day trading volume in the on-chain pools it tracks, so a token that trades mostly elsewhere looks thin here; a rough guide, not a quote, because a seller of this size moves the price):\n- POPCAT: {{f100}} traded over the last day, and the position is {{f101}} of that; selling {{f99}} of each day's volume, it would take {{f102}}.\n- Bonk: {{f103}} traded over the last day, and the position is {{f104}} of that; selling {{f99}} of each day's volume, it would take {{f105}}.\nToken safety (Coingecko token info; the share held by the ten largest holders includes liquidity pools and treasuries):\n- POPCAT: GeckoTerminal score {{f93}}, the ten largest holders hold {{f94}}, {{f95}} holders, mint authority active: no, freeze authority active: no, honeypot flag: unknown.\n- Bonk: GeckoTerminal score {{f96}}, the ten largest holders hold {{f97}}, {{f98}} holders, mint authority active: no, freeze authority active: no, honeypot flag: unknown.\nPolicy breaches:\n- POPCAT is {{f4}} of the wallet, above the {{f106}} single-asset cap.\n- Bonk is {{f6}} of the wallet, above the {{f106}} single-asset cap.\n- USD stablecoins are {{f16}} of the wallet, below the {{f107}} minimum.\n- POPCAT: only {{f57}} of the position can be sold within the loss limit, below the {{f108}} you require.\n- Bonk: only {{f89}} of the position can be sold within the loss limit, below the {{f108}} you require.\nRebalance proposal (draft for a human to review; nothing is executed):\n- Reduce POPCAT by about {{f109}}. One sale at the loss limit is at most {{f27}}, so plan for at least {{f110}} separate sales. The quotes do not show how fast liquidity returns between sales.\n- Reduce Bonk by about {{f111}}. One sale at the loss limit is at most {{f63}}, so plan for at least {{f112}} separate sales. The quotes do not show how fast liquidity returns between sales.\n- Add about {{f113}} in USD stablecoins to reach the minimum (sales above made into USDC count toward this).\nData provided by CoinGecko (https://www.coingecko.com).",
+  "icons": {
+    "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr": {
+      "url": "https://coin-images.coingecko.com/coins/images/33760/large/image.jpg?1702964227",
+      "receipt": "r22"
+    },
+    "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263": {
+      "url": "https://coin-images.coingecko.com/coins/images/28600/large/bonk.jpg?1696527587",
+      "receipt": "r22"
+    },
+    "11111111111111111111111111111111": {
+      "url": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
+      "receipt": "r22"
+    },
+    "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": {
+      "url": "https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661",
+      "receipt": "r22"
+    },
+    "7TgfC7finEVA1QcCbn1Jb2cz4RiDL4if4ATEGHZupump": {
+      "url": "https://coin-images.coingecko.com/coins/images/102172509/large/IMG_4082.jpeg?1773583792",
+      "receipt": "r22"
+    }
+  },
+  "headline": {
+    "measuredFact": "f90",
+    "exitableFact": "f91",
+    "shareFact": "f92",
+    "symbols": [
+      "POPCAT",
+      "Bonk"
+    ]
+  },
+  "receipts": [
+    {
+      "id": "r1",
+      "source": "coingecko",
+      "method": "GET",
+      "url": "https://pro-api.coingecko.com/api/v3/onchain/wallets/CSSJFgoeqidqVtHKSNP7i7s6WX8APHfH2kYGdLV195Jb/balances?networks=solana&value_usd_min=1",
+      "status": 200,
+      "fetchedAt": "2026-12-02T16:38:42.589Z",
+      "sha256": "8cdcb38ddb2080810ed51df228d5def630efdc0963429a2123771edb80872acf"
+    },
+    {
+      "id": "r2",
+      "source": "coingecko",
+      "method": "GET",
+      "url": "https://pro-api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=usd-stablecoin&per_page=250&page=1",
+      "status": 200,
+      "fetchedAt": "2026-12-02T16:38:42.998Z",
+      "sha256": "6247fa1935d90a43de4a27331d753c6855f44ff2269e47c2660df5c196f3f50a"
+    },
+    {
+      "id": "r3",
+      "source": "coingecko",
+      "method": "GET",
+      "url": "https://pro-api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=liquid-staking-tokens&per_page=250&page=1",
+      "status": 200,
+      "fetchedAt": "2026-12-02T16:38:43.418Z",
+      "sha256": "3aa7ca300cc091a4ed9223db5bc30be5d9268eeb324b5bb574e30af55ddb239a"
+    },
+    {
+      "id": "r4",
+      "source": "coingecko",
+      "method": "GET",
+      "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "status": 200,
+      "fetchedAt": "2026-12-02T16:38:43.716Z",
+      "sha256": "fd8dbafd917cfb6dee864f2954fd1107b33d66f7034a684ace30f0e67a86465e"
+    },
+    {
+      "id": "r5",
+      "source": "jupiter",
+      "method": "GET",
+      "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=65000041665121064&slippageBps=50",
+      "status": 200,
+      "fetchedAt": "2026-12-02T16:38:43.879Z",
+      "sha256": "d261f93d3c028ceb1f32a3c3110009551fcbb06ad81967f0990f4ca2e5494ac3"
+    },
+    {
+      "id": "r6",
+      "source": "jupiter",
+      "method": "GET",
+      "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=16250010416280266&slippageBps=50",
+      "status": 200,
+      "fetchedAt": "2026-12-02T16:38:44.110Z",
+      "sha256": "1713f4dad7ea949b1395681a282593e6a0ab4333fdbb2e7a04264c647370156f"
+    },
+    {
+      "id": "r7",
+      "source": "jupiter",
+      "method": "GET",
+      "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=4062502604070066&slippageBps=50",
+      "status": 200,
+      "fetchedAt": "2026-12-02T16:38:44.493Z",
+      "sha256": "3bcaadba3b8de8b0d94eed889efb36757b48cbb8361a3b68888cab4a78471651"
+    },
+    {
+      "id": "r8",
+      "source": "jupiter",
+      "method": "GET",
+      "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=1015625651017516&slippageBps=50",
+      "status": 200,
+      "fetchedAt": "2026-12-02T16:38:45.060Z",
+      "sha256": "b4d3b399b4138a4206ed3ad847039640d235c2c680c6b92508f67c2c9103c43b"
+    },
+    {
+      "id": "r9",
+      "source": "jupiter",
+      "method": "GET",
+      "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=253906412754379&slippageBps=50",
+      "status": 200,
+      "fetchedAt": "2026-12-02T16:38:45.159Z",
+      "sha256": "51d61bde1480ab65f91dcffbfe16bbc62a5a85b21bcd2f8559ccef090b277e88"
+    },
+    {
+      "id": "r10",
+      "source": "jupiter",
+      "method": "GET",
+      "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=634766031885947&slippageBps=50",
+      "status": 200,
+      "fetchedAt": "2026-12-02T16:38:45.464Z",
+      "sha256": "bef9164089c82458d6f41f7c0d94c31cacc2dc819e1360812b5e833a60ead0e8"
+    },
+    {
+      "id": "r11",
+      "source": "jupiter",
+      "method": "GET",
+      "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=825195841451731&slippageBps=50",
+      "status": 200,
+      "fetchedAt": "2026-12-02T16:38:45.781Z",
+      "sha256": "734897cce85b846030770da83523b54dc4b6504071c2829e92070abc4430cdbb"
+    },
+    {
+      "id": "r12",
+      "source": "jupiter",
+      "method": "GET",
+      "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=729980936668839&slippageBps=50",
+      "status": 200,
+      "fetchedAt": "2026-12-02T16:38:46.090Z",
+      "sha256": "d7d3fa738a2a1fab2cb0f74c06cb67b005103813c968dbb52f804c55ba294209"
+    },
+    {
+      "id": "r13",
+      "source": "jupiter",
+      "method": "GET",
+      "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=70000000000001100&slippageBps=50",
+      "status": 200,
+      "fetchedAt": "2026-12-02T16:38:46.697Z",
+      "sha256": "dd2df5eb7d20131ee96f11e7eafa7e55b8d8feeb7c8fde13765dbbc7efd53edc"
+    },
+    {
+      "id": "r14",
+      "source": "jupiter",
+      "method": "GET",
+      "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=17500000000000275&slippageBps=50",
+      "status": 200,
+      "fetchedAt": "2026-12-02T16:38:46.816Z",
+      "sha256": "2677c9136e0739c3200ce21bc3fa6ce5e58e4fe9147839735efce7cadc511d93"
+    },
+    {
+      "id": "r15",
+      "source": "jupiter",
+      "method": "GET",
+      "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=4375000000000068&slippageBps=50",
+      "status": 200,
+      "fetchedAt": "2026-12-02T16:38:47.141Z",
+      "sha256": "e57cfacbb48cfbcfd25ef8d1ea79f39a3d6e18c0aa0ecfa24c06717194730ea5"
+    },
+    {
+      "id": "r16",
+      "source": "jupiter",
+      "method": "GET",
+      "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=1093750000000017&slippageBps=50",
+      "status": 200,
+      "fetchedAt": "2026-12-02T16:38:47.757Z",
+      "sha256": "b13a1265724b6af70f48fcbadbe63073fc02114a8de25c61e43bbbf3b9302b0e"
+    },
+    {
+      "id": "r17",
+      "source": "jupiter",
+      "method": "GET",
+      "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=2734375000000042&slippageBps=50",
+      "status": 200,
+      "fetchedAt": "2026-12-02T16:38:47.880Z",
+      "sha256": "af29e1c98a38fdf9387458da6a341d642dab8b1a31158fa6ad2f22c5ce55dfa2"
+    },
+    {
+      "id": "r18",
+      "source": "jupiter",
+      "method": "GET",
+      "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=3554687500000055&slippageBps=50",
+      "status": 200,
+      "fetchedAt": "2026-12-02T16:38:48.180Z",
+      "sha256": "c1e40b89011957f576c471b61488cd713cb9d9a1fa773c762cbfd12711b8f444"
+    },
+    {
+      "id": "r19",
+      "source": "jupiter",
+      "method": "GET",
+      "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=3144531250000048&slippageBps=50",
+      "status": 200,
+      "fetchedAt": "2026-12-02T16:38:48.471Z",
+      "sha256": "ea1216d3a02f0fec2677606023d6bd110d7a7f38a9ffc4e0ce87badd25742c49"
+    },
+    {
+      "id": "r20",
+      "source": "coingecko",
+      "method": "GET",
+      "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr/info",
+      "status": 200,
+      "fetchedAt": "2026-12-02T16:38:48.907Z",
+      "sha256": "dcf667f4fec807c131493f2db0c972297d9c747c90eb8b31aade67e8a2e322da"
+    },
+    {
+      "id": "r21",
+      "source": "coingecko",
+      "method": "GET",
+      "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/info",
+      "status": 200,
+      "fetchedAt": "2026-12-02T16:38:49.319Z",
+      "sha256": "24b6770f78223216ef37b97d4dfa1a395023d40da763e58f1d8a20b2084af594"
+    },
+    {
+      "id": "r22",
+      "source": "coingecko",
+      "method": "GET",
+      "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/multi/7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr,DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263,So11111111111111111111111111111111111111112,Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB,94ag2bTrsfm58B3E5nWkHT4kniNGqPiThyB49U7mpump,7TgfC7finEVA1QcCbn1Jb2cz4RiDL4if4ATEGHZupump",
+      "status": 200,
+      "fetchedAt": "2026-12-02T16:38:49.935Z",
+      "sha256": "731088b1e3e9fe612d1d8f2dba4ae3bd426e239875420c6d7cddcfdc57089c9c"
+    }
+  ],
+  "bundleHash": "42c3d75ed31a259f0fdcfc768982152cca968da93ae99e646cdd429bb7a9918a"
+}

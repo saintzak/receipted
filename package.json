@@ -1,0 +1,23 @@
+{
+  "name": "receipted",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Solana wallet risk agent: measured exit liquidity, policy breaches, and a verifier that rejects untraceable numbers.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test \"test/**/*.test.mjs\"",
+    "agent": "node src/agent.mjs",
+    "verify": "node src/verify/cli.mjs",
+    "scan": "node scripts/scan-secrets.mjs",
+    "record": "node scripts/record-fixture.mjs",
+    "replay": "node src/agent.mjs --replay fixtures/whale-demo",
+    "ui": "node src/server.mjs",
+    "watch": "node src/watch.mjs",
+    "e2e": "node scripts/e2e.mjs",
+    "e2e:live": "node scripts/e2e-live.mjs"
+  },
+  "license": "MIT"
+}

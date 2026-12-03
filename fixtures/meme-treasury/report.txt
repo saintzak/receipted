@@ -1,0 +1,28 @@
+Wallet CSSJFgoeqidqVtHKSNP7i7s6WX8APHfH2kYGdLV195Jb holds $3.34M across 6 positions (Solana).
+Largest priced positions (smaller ones are omitted; the full list is in the stored receipt):
+- POPCAT: $1.84M (55.1% of wallet)
+- Bonk: $1.50M (44.9% of wallet)
+- SOL: $70.85 (0.0% of wallet)
+- USDT: $49.92 (0.0% of wallet)
+- AI: $2.24 (0.0% of wallet)
+- LADYBUG: $1.01 (0.0% of wallet)
+Exposure by group (membership from Coingecko categories):
+- USD stablecoins: $49.92 (0.0% of wallet) - USDT
+- SOL and liquid staking tokens: $70.85 (0.0% of wallet) - SOL
+Exit liquidity (sell into USDC via live Jupiter quotes, loss measured against the Coingecko price):
+- POPCAT: $18.0K of $1.84M (1.0%) sells within the 2.00% limit, losing 1.91%; the next tested amount, $20.7K, would lose 2.10%.
+- Bonk: $58.6K of $1.50M (3.9%) sells within the 2.00% limit, losing 1.56%; the next tested amount, $67.4K, would lose 2.20%.
+Token safety (Coingecko token info; the share held by the ten largest holders includes liquidity pools and treasuries):
+- POPCAT: GeckoTerminal score 89, the ten largest holders hold 41.7%, 137260 holders, mint authority active: no, freeze authority active: no.
+- Bonk: GeckoTerminal score 62, the ten largest holders hold 40.6%, 1021337 holders, mint authority active: no, freeze authority active: no.
+Policy breaches:
+- POPCAT is 55.1% of the wallet, above the 35.0% single-asset cap.
+- Bonk is 44.9% of the wallet, above the 35.0% single-asset cap.
+- USD stablecoins are 0.0% of the wallet, below the 20.0% minimum.
+- POPCAT: only 1.0% of the position can be sold within the loss limit, below the 50.0% you require.
+- Bonk: only 3.9% of the position can be sold within the loss limit, below the 50.0% you require.
+Rebalance proposal (draft for a human to review; nothing is executed):
+- Reduce POPCAT by about $671.9K. One sale at the loss limit is at most $18.0K, so plan for at least 38 separate sales. The quotes do not show how fast liquidity returns between sales.
+- Reduce Bonk by about $330.9K. One sale at the loss limit is at most $58.6K, so plan for at least 6 separate sales. The quotes do not show how fast liquidity returns between sales.
+- Add about $668.6K in USD stablecoins to reach the minimum.
+Data provided by CoinGecko (https://www.coingecko.com).

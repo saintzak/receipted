@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+node_modules/
+cache/
+*.log
+reports/
+
+# internal planning, hackathon listing copies and the demo video (uploaded separately) are not part of the repo
+long-tail-*.json
+task_plan.md
+.competition/
+artifacts/
+watch/

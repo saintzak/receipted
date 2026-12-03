@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Receipted measures how much of a Solana wallet you can actually sell and proves every number against stored CoinGecko and Jupiter responses.">
+<meta name="theme-color" content="#070b08">
+<title>Receipted</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234bcc00'/%3E%3Cpath d='M9 17l5 5 9-11' fill='none' stroke='%230b130d' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="mark" aria-hidden="true"></span><span class="name">Receipted</span><span class="pill soft">read-only</span></div>
+  <div class="top-mid">
+    <div class="seg" role="tablist" aria-label="Data source">
+      <button id="mode-replay" role="tab" aria-selected="true">Recorded demo</button>
+      <button id="mode-live" role="tab" aria-selected="false">Live wallet</button>
+    </div>
+    <select id="fixture" aria-label="Recorded run"></select>
+    <input id="wallet" hidden spellcheck="false" autocomplete="off" placeholder="Paste a public Solana address" aria-label="Solana address">
+  </div>
+  <div class="top-right">
+    <span id="run-note" class="dim"></span>
+    <button id="run" class="btn primary">Run report</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <div id="status" class="status" hidden></div>
+
+  <section id="empty" class="empty">
+    <div class="stamp-lg" aria-hidden="true">RECEIPTED</div>
+    <h1>Every number on this page comes with a receipt.</h1>
+    <p>Receipted measures how much of a Solana wallet you can actually sell, then proves each figure against the stored API response it came from.</p>
+    <button id="run2" class="btn primary big">Run the recorded demo</button>
+  </section>
+
+  <div id="out" hidden>
+    <section class="hero">
+      <div id="wallet-row" class="wallet-row"></div>
+      <h1 id="hero-line"></h1>
+      <p id="hero-sub" class="hero-sub"></p>
+      <div id="kpis" class="kpis"></div>
+    </section>
+
+    <div class="cols">
+      <div class="col-main">
+        <section class="card" id="ask-card"></section>
+        <section class="card" id="curve-card"></section>
+        <section class="card" id="tokens-card"></section>
+        <section class="card" id="exposure-card"></section>
+        <section class="card" id="breaches-card"></section>
+        <section class="card" id="proposal-card"></section>
+      </div>
+      <aside class="col-side">
+        <section class="card" id="policy-card">
+          <h3>Exit policy <span class="sub">re-runs instantly</span></h3>
+          <div id="sliders"></div>
+          <label class="chk"><input type="checkbox" id="p-mint"> Flag active mint authority</label>
+          <label class="chk"><input type="checkbox" id="p-freeze"> Flag active freeze authority</label>
+          <p class="hint" id="slip-note">Loss limit is fixed in recorded mode: only quotes at this limit were recorded.</p>
+          <button id="reset" class="btn ghost">Reset policy</button>
+        </section>
+        <section class="card" id="tamper-card"></section>
+        <section class="card" id="anchor-card"></section>
+        <p class="fine">Never signs, swaps or sends anything. Data provided by <a href="https://www.coingecko.com" target="_blank" rel="noopener">CoinGecko</a>.</p>
+      </aside>
+    </div>
+  </div>
+</main>
+<footer class="foot">Data provided by <a href="https://www.coingecko.com" target="_blank" rel="noopener">CoinGecko</a>. Swap quotes from Jupiter. Read-only: Receipted never signs, swaps or sends anything. Not financial advice.</footer>
+
+<aside id="drawer" class="drawer" hidden aria-label="Receipt">
+  <div class="paper">
+    <div class="paper-head"><strong>Receipt</strong><button id="drawer-close" class="x" aria-label="Close">&times;</button></div>
+    <div id="drawer-body"></div>
+  </div>
+</aside>
+<script src="/app.js" type="module"></script>
+</body>
+</html>

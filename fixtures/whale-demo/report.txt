@@ -1,0 +1,44 @@
+Wallet 9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM holds $1.77B across 277 positions (Solana).
+Largest priced positions (smaller ones are omitted; the full list is in the stored receipt):
+- SOL: $671.44M (38.0% of wallet)
+- USD1: $500.26M (28.3% of wallet)
+- BNSOL: $314.18M (17.8% of wallet)
+- TRUMP: $44.93M (2.5% of wallet)
+- PUMP: $37.99M (2.1% of wallet)
+- RENDER: $34.06M (1.9% of wallet)
+- PENGU: $25.44M (1.4% of wallet)
+- RAY: $21.73M (1.2% of wallet)
+- Bonk: $18.21M (1.0% of wallet)
+- ETH: $15.27M (0.9% of wallet)
+Exposure by group (membership from Coingecko categories):
+- USD stablecoins: $500.26M (28.3% of wallet) - USD1, USDC
+- SOL and liquid staking tokens: $985.62M (55.7% of wallet) - SOL, BNSOL
+Exit liquidity (sell into USDC via live Jupiter quotes, loss measured against the Coingecko price):
+- SOL: $5.08M of $671.44M (0.8%) sells within the 2.00% limit, losing 1.85%; the next tested amount, $5.57M, would lose 2.07%.
+- BNSOL: $1.69M of $314.18M (0.5%) sells within the 2.00% limit, losing 1.90%; the next tested amount, $1.92M, would lose 2.04%.
+- TRUMP: $142.6K of $44.93M (0.3%) sells within the 2.00% limit, losing 1.64%; the next tested amount, $159.1K, would lose 2.12%.
+- PUMP: $426.6K of $37.99M (1.1%) sells within the 2.00% limit, losing 1.81%; the next tested amount, $482.3K, would lose 2.00%.
+- RENDER: $23.9K of $34.06M (0.1%) sells within the 2.00% limit, losing 1.88%; the next tested amount, $27.0K, would lose 2.05%.
+- PENGU: $173.9K of $25.44M (0.7%) sells within the 2.00% limit, losing 1.79%; the next tested amount, $192.5K, would lose 2.29%.
+Token safety (Coingecko token info; the share held by the ten largest holders includes liquidity pools and treasuries):
+- BNSOL: GeckoTerminal score 48, the ten largest holders hold 99.4%, 14586 holders, mint authority active: yes, freeze authority active: no.
+- TRUMP: GeckoTerminal score 87, the ten largest holders hold 88.0%, 693951 holders, mint authority active: no, freeze authority active: no.
+- PUMP: GeckoTerminal score 87, the ten largest holders hold 59.6%, 458113 holders, mint authority active: no, freeze authority active: no.
+- RENDER: GeckoTerminal score 58, the ten largest holders hold 46.6%, 131558 holders, mint authority active: yes, freeze authority active: yes.
+- PENGU: GeckoTerminal score 45, the ten largest holders hold 44.8%, 562544 holders, mint authority active: no, freeze authority active: no.
+Policy breaches:
+- SOL is 38.0% of the wallet, above the 35.0% single-asset cap.
+- SOL: only 0.8% of the position can be sold within the loss limit, below the 50.0% you require.
+- BNSOL: only 0.5% of the position can be sold within the loss limit, below the 50.0% you require.
+- TRUMP: only 0.3% of the position can be sold within the loss limit, below the 50.0% you require.
+- PUMP: only 1.1% of the position can be sold within the loss limit, below the 50.0% you require.
+- RENDER: only 0.1% of the position can be sold within the loss limit, below the 50.0% you require.
+- PENGU: only 0.7% of the position can be sold within the loss limit, below the 50.0% you require.
+- BNSOL: mint authority is still active (common for issuers of staked or wrapped tokens, a risk for new tokens).
+- BNSOL: the ten largest holders hold 99.4%, above the 60.0% red-flag level.
+- TRUMP: the ten largest holders hold 88.0%, above the 60.0% red-flag level.
+- RENDER: mint authority is still active (common for issuers of staked or wrapped tokens, a risk for new tokens).
+- RENDER: freeze authority is still active.
+Rebalance proposal (draft for a human to review; nothing is executed):
+- Reduce SOL by about $52.34M. One sale at the loss limit is at most $5.08M, so plan for at least 11 separate sales. The quotes do not show how fast liquidity returns between sales.
+Data provided by CoinGecko (https://www.coingecko.com).
