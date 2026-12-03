@@ -1,0 +1,15 @@
+# Recorded CoinGecko and Jupiter responses (Solana addresses and SHA-256 hashes) trip the generic-api-key
+# entropy rule. They hold no keys: scripts/scan-secrets.mjs checks for real key shapes on every run.
+title = "Receipted"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Recorded public API responses used as demo fixtures"
+paths = ['''^fixtures/''']
+
+[[allowlists]]
+description = "Fake test key and a rule identifier, both flagged by the generic entropy rule"
+regexTarget = "line"
+regexes = ['''CG-TESTKEY-1234567890''', '''RED_FLAG_HOLDER_CONCENTRATION''']

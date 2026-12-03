@@ -33,9 +33,10 @@ function chip(id, cls = "") {
   return h("button", { class: `chip ${cls}`, type: "button", title: `${f.label}. Click to see where this number comes from.`, onclick: () => openFact(id) }, f.display);
 }
 function withChips(line) {
-  return line.split(/(\{\{f\d+\}\})/).map((part) => {
+  return line.split(/(\{\{f\d+\}\})/).map((part, i, parts) => {
     const m = part.match(/^\{\{(f\d+)\}\}$/);
-    return m ? chip(m[1]) : part;
+    // a chip right after "(" is pulled in so the bracket does not look detached
+    return m ? chip(m[1], parts[i - 1]?.endsWith("(") ? "after-paren" : "") : part;
   });
 }
 const PALETTE = ["#4bcc00", "#f5b547", "#6fb7ff", "#c58bff", "#ff8a7a", "#5fd6c4", "#e6d36b"];
@@ -56,7 +57,14 @@ function coin(symbol, address) {
 
 // ---------- receipt drawer ----------
 const drawer = $("drawer");
-const closeDrawer = () => (drawer.hidden = true);
+let drawerOpener = null;
+const closeDrawer = () => {
+  if (drawer.hidden) return;
+  drawer.hidden = true;
+  // keyboard users return to the chip they opened the receipt from
+  if (drawerOpener?.isConnected) drawerOpener.focus();
+  drawerOpener = null;
+};
 $("drawer-close").onclick = closeDrawer;
 drawer.addEventListener("click", (e) => { if (e.target === drawer) closeDrawer(); });
 document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeDrawer(); });
@@ -65,7 +73,9 @@ async function openFact(id) {
   const f = fact(id);
   const body = $("drawer-body");
   body.replaceChildren();
+  drawerOpener = drawer.hidden ? document.activeElement : drawerOpener;
   drawer.hidden = false;
+  $("drawer-close").focus();
   const d = f.derivation;
   body.append(
     state.run.verification.ok ? h("span", { class: "stamp" }, "VERIFIED") : null,
@@ -486,4 +496,7 @@ $("run2").onclick = run;
   buildPolicyControls();
   setMode("replay");
   if (!state.config.liveAvailable) $("mode-live").title = "Needs an API key on the server";
+  // The recorded demo needs no key and no network, so the first screen already shows a verified report.
+  await run();
+  if (!state.run) $("empty").hidden = false; // the automatic run failed: offer the manual start
 })();

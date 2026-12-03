@@ -3,7 +3,8 @@ import { readFileSync, readdirSync, statSync, existsSync } from "node:fs";
 import { join, relative } from "node:path";
 
 const root = process.cwd();
-const SKIP_DIRS = new Set([".git", "node_modules"]);
+// artifacts/ is git-ignored local output (recordings, the voice venv and its multi-gigabyte model cache).
+const SKIP_DIRS = new Set([".git", "node_modules", "artifacts"]);
 // Local secret files are git-ignored and are where the keys are supposed to live; .env.example is scanned.
 const isSecretFile = (name) => name.startsWith(".env") && name !== ".env.example";
 // Everything else is scanned except media.
