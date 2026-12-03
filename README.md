@@ -19,7 +19,7 @@ An AI agent that reports numbers is only useful if you can trust them. So the ag
 Requires Node.js 22 or newer. No dependencies to install.
 
 ```bash
-git clone <repository-url> receipted && cd receipted
+git clone https://github.com/saintzak/receipted.git && cd receipted
 npm run replay        # CLI report from recorded real responses, no key, no network
 npm run ui            # web UI at http://127.0.0.1:4310 (use "Recorded demo")
 npm test              # unit, adversarial and server tests
